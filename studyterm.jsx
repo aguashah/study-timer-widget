@@ -1,5 +1,5 @@
 // STUDY//TERM — study stopwatch for Übersicht (standalone: no Obsidian needed)
-// Install: double-click install.command in this repo (https://github.com/SlicingReaper/study-timer-widget).
+// Install: double-click install.command in this repo (https://github.com/aguashah/study-timer-widget).
 // Backend: ~/Library/Application Support/STUDYTERM/standalone/bin/studyterm.py
 // Timer state: …/standalone/studyterm/state.json (survives sleep, reboot, quit) · sessions: …/standalone/data/sessions.csv
 //
