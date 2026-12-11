@@ -1,5 +1,7 @@
 # ⏱️ STUDY//TERM — study stopwatch
 
+**▶ [Play / try it live in your browser](https://slicingreaper.github.io/widgets/?w=studyterm)**: the real widget code, no install.
+
 ![macOS](https://img.shields.io/badge/macOS-Übersicht-3ef0ff?style=flat-square&logo=apple&logoColor=white&labelColor=040914) ![Vibecoded](https://img.shields.io/badge/vibecoded-with%20Claude-ff5ad9?style=flat-square&labelColor=040914)
 
 A focus timer that **logs what you did**. Start it, pause it, and when you log the session, write one line about what you got done. Every logged session lands in a CSV, feeds a stats page and pays points into [WALLET//Ð](https://github.com/SlicingReaper/points-wallet-widget).
